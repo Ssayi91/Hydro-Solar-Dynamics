@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Hydro Solar Dynamics Limited</title>
+  
+  <!-- Montserrat Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif']
+          },
+          colors: {
+            primary: '#0c4a6e',
+            secondary: '#0ea5e9',
+            accent: '#0284c7',
+            light: '#f8fafc'
+          },
+          clipPath: {
+            'education': 'polygon(0 15%, 100% 0%, 100% 85%, 0% 100%)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Parallax Hero */
+    .parallax-hero {
+      background-image: url('assets/about\ bannerjpg');
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .parallax-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+      text-align: center;
+      padding: 0 1.5rem;
+    }
+
+    /* Clip-path education banner */
+    .clip-banner {
+      clip-path: polygon(0 15%, 100% 0%, 100% 85%, 0% 100%);
+      background: linear-gradient(135deg, #0c4a6e, #0ea5e9);
+      color: white;
+    }
+
+    /* Smooth scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+    <!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="fixed inset-0 z-40 hidden">
+  <!-- Backdrop -->
+  <div class="fixed inset-0 bg-black bg-opacity-50" id="menu-backdrop"></div>
+  
+  <!-- Slide-in Menu -->
+  <div class="fixed top-0 right-0 h-full w-4/5 max-w-sm bg-white shadow-lg transform transition-transform duration-300 translate-x-full" id="menu-panel">
+    <div class="p-6 flex flex-col h-full">
+      <div class="flex justify-between items-center mb-8">
+        <div class="text-xl font-bold text-primary">Menu</div>
+        <button id="menu-close" class="text-gray-600 hover:text-gray-900">
+          <i class="fas fa-times text-2xl"></i>
+        </button>
+      </div>
+      
+      <nav class="flex flex-col space-y-5">
+        <a href="index.html" class="text-lg font-medium hover:text-accent">Home</a>
+        <a href="about.html" class="text-lg font-medium text-accent">About</a>
+        <a href="services.html" class="text-lg font-medium hover:text-accent">Services</a>
+        <a href="projects.html" class="text-lg font-medium hover:text-accent">Projects</a>
+        <a href="contact.html" class="text-lg font-medium hover:text-accent">Contact</a>
+      </nav>
+
+      <div class="mt-auto pt-6 border-t border-gray-200">
+        <p class="text-sm text-gray-600">Hydro Solar Dynamics Ltd<br>© 2025</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Header -->
+ <!-- Header with Working Mobile Menu -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+  <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+    <div class="text-xl md:text-2xl font-bold text-primary">Hydro Solar Dynamics Ltd</div>
+    
+    <!-- Desktop Nav -->
+    <div class="hidden md:flex space-x-6">
+      <a href="index.html" class="font-medium hover:text-accent">Home</a>
+      <a href="about.html" class="font-medium text-accent">About</a>
+      <a href="services.html" class="font-medium hover:text-accent">Services</a>
+      <a href="projects.html" class="font-medium hover:text-accent">Projects</a>
+      <a href="contact.html" class="font-medium hover:text-accent">Contact</a>
+    </div>
+
+    <!-- Mobile Hamburger Button -->
+    <button id="menu-toggle" class="md:hidden text-gray-800 focus:outline-none">
+      <i class="fas fa-bars text-2xl"></i>
+    </button>
+  </div>
+</header>
+  <!-- Hero Parallax -->
+  <section class="parallax-hero">
+    <div class="hero-content max-w-3xl">
+      <h1 class="text-3xl md:text-4xl font-bold">About Hydro Solar Dynamics Limited</h1>
+    </div>
+  </section>
+
+  <!-- Company Overview -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 max-w-5xl">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold text-primary mb-6">Who We Are</h2>
+        <p class="text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
+          Hydro Solar Dynamics Limited is a Nairobi-based water solutions enterprise that has been delivering high-yield, sustainable boreholes and solar-powered water systems across Kenya since 2012. We combine geological science, precision drilling technology, and renewable energy to solve water scarcity—responsibly and affordably.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h3 class="text-2xl font-bold mb-4 text-primary">Our Expertise</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+              <span>WRA-licensed hydrogeological surveys & borehole drilling</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+              <span>End-to-end solar pump design & installation (0.5HP – 5HP)</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+              <span>Water quality testing with certified lab partners</span>
+            </li>
+            <li class="flex items-start">
+              <i class="fas fa-check-circle text-secondary mt-1 mr-3"></i>
+              <span>Real-time yield monitoring & digital borehole logs</span>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <img src="assets/community borehole.jpg" 
+               alt="Borehole Drilling in Kenya" class="rounded-xl shadow-md w-full">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact & Values -->
+  <section class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4 max-w-5xl">
+      <h2 class="text-3xl font-bold text-center mb-12">Our Impact & Principles</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-sm text-center">
+          <div class="text-3xl font-bold text-secondary mb-2">100+</div>
+          <p>Boreholes Drilled</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm text-center">
+          <div class="text-3xl font-bold text-secondary mb-2">95%</div>
+          <p>Client Retention Rate</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-sm text-center">
+          <div class="text-3xl font-bold text-secondary mb-2">100%</div>
+          <p>Solar Systems Installed Off-Grid</p>
+        </div>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-light p-6 rounded-xl border">
+          <h3 class="font-bold text-xl text-primary mb-3">Commitment to Sustainability</h3>
+          <p>We eliminate diesel dependency by integrating solar pumping from day one—reducing carbon footprint and operational cost for clients.</p>
+        </div>
+        <div class="bg-light p-6 rounded-xl border">
+          <h3 class="font-bold text-xl text-primary mb-3">Community-Centric Approach</h3>
+          <p>We prioritize water access for schools, clinics, and smallholder farmers—because water is a human right, not a luxury.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Education - Clip Path Section -->
+  <section class="py-20 clip-banner relative">
+    <div class="container mx-auto px-4 max-w-4xl text-center relative z-10">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Customer Education</h2>
+      <p class="text-lg mb-8 opacity-90 max-w-3xl mx-auto">
+        We believe informed clients make better decisions. That’s why we empower you with knowledge—before, during, and after your project.
+      </p>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10 text-left">
+        <div class="bg-white/10 backdrop-blur-sm p-6 rounded-lg">
+          <h3 class="font-bold text-lg mb-2">How Deep Should My Borehole Be?</h3>
+          <p class="text-sm opacity-90">Depth depends on local geology—not price. We never drill deeper than necessary, saving you cost without compromising yield.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm p-6 rounded-lg">
+          <h3 class="font-bold text-lg mb-2">Solar vs. Electric Pumps?</h3>
+          <p class="text-sm opacity-90">Solar eliminates power bills and works during outages. We calculate ROI so you see long-term savings from day one.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm p-6 rounded-lg">
+          <h3 class="font-bold text-lg mb-2">Water Testing: Why It Matters</h3>
+          <p class="text-sm opacity-90">Clear ≠ safe. We test for bacteria, nitrates, and heavy metals to protect your family or livestock.</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm p-6 rounded-lg">
+          <h3 class="font-bold text-lg mb-2">Maintenance Tips</h3>
+          <p class="text-sm opacity-90">Annual check-ups prevent 90% of pump failures. We offer low-cost service plans for peace of mind.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compliance & Trust -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 max-w-4xl text-center">
+      <h2 class="text-3xl font-bold mb-8">Built on Trust & Compliance</h2>
+      <div class="flex flex-wrap justify-center gap-6 text-gray-700">
+        <div class="flex items-center">
+          <i class="fas fa-file-contract text-secondary text-xl mr-2"></i>
+          <span>Water Resources Authority (WRA) Licensed</span>
+        </div>
+        <div class="flex items-center">
+          <i class="fas fa-leaf text-secondary text-xl mr-2"></i>
+          <span>NEMA Environmental Compliance</span>
+        </div>
+        <div class="flex items-center">
+          <i class="fas fa-shield-alt text-secondary text-xl mr-2"></i>
+          <span>100% Legal Borehole Registration Support</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-gray-50 text-center">
+    <div class="container mx-auto px-4">
+      <h3 class="text-2xl font-bold mb-4">Ready to Solve Your Water Challenge?</h3>
+      <p class="mb-6 max-w-xl mx-auto">Get a free consultation, site assessment, and transparent quote—no obligation.</p>
+      <a href="contact.html" class="inline-block bg-secondary hover:bg-blue-400 text-white font-semibold px-8 py-3.5 rounded-lg shadow transition">Request a Free Assessment</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-10">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-bold text-white mb-3">Hydro Solar Dynamics Ltd</h3>
+          <p class="text-sm">End-to-end water solutions powered by science and solar energy.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Navigation</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-white">Home</a></li>
+            <li><a href="about.html" class="hover:text-white">About Us</a></li>
+            <li><a href="services.html" class="hover:text-white">Services</a></li>
+            <li><a href="projects.html" class="hover:text-white">Projects</a></li>
+            <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Contact</h4>
+          <p class="text-sm">📍 Utawala, Nairobi, Kenya</p>
+          <p class="text-sm">📞 +254 7XX XXX XXX</p>
+          <p class="text-sm">✉️ info@hydrosolardynamics.co.ke</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Connect</h4>
+          <div class="flex space-x-4 text-xl">
+            <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/2547XXXXXXXX" class="hover:text-white"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-6 text-center text-sm">
+        &copy; 2025 Hydro Solar Dynamics Limited. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+    <script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const menuClose = document.getElementById('menu-close');
+  const menuBackdrop = document.getElementById('menu-backdrop');
+  const menuPanel = document.getElementById('menu-panel');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  // Open menu
+  menuToggle?.addEventListener('click', () => {
+    mobileMenu.classList.remove('hidden');
+    setTimeout(() => {
+      menuPanel.classList.remove('translate-x-full');
+    }, 10);
+  });
+
+  // Close menu (via close button, backdrop, or link click)
+  function closeMenu() {
+    menuPanel.classList.add('translate-x-full');
+    setTimeout(() => {
+      mobileMenu.classList.add('hidden');
+    }, 300);
+  }
+
+  menuClose?.addEventListener('click', closeMenu);
+  menuBackdrop?.addEventListener('click', closeMenu);
+
+  // Close when clicking a nav link
+  document.querySelectorAll('#menu-panel a').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
+</script>
+ 
+
+</body>
+</html>

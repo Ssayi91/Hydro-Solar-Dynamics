@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hydro Solar Dynamics Limited | Borehole & Solar Water Solutions</title>
+  
+  <!-- Montserrat Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS (for rapid responsive layout) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif']
+          },
+          colors: {
+            primary: '#0c4a6e',    /* Deep water blue */
+            secondary: '#0ea5e9',  /* Bright sky/aqua */
+            accent: '#0284c7',
+            light: '#f8fafc'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Parallax Hero */
+    .parallax-hero {
+      background-image: url('assets/borehole\ banner.jpg');
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .parallax-hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+    .parallax-content {
+      position: relative;
+      z-index: 2;
+      color: white;
+      text-align: center;
+      padding: 0 1.5rem;
+    }
+
+    /* Smooth scroll behavior */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Project card hover */
+    .project-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobile-menu" class="hidden fixed inset-0 bg-black bg-opacity-60 z-50" style="display:none;">
+    <div class="bg-white w-4/5 h-full p-6 relative">
+      <button id="close-menu" class="absolute top-4 right-4 text-2xl text-gray-700">&times;</button>
+      <nav class="mt-12 flex flex-col space-y-5 text-lg">
+        <a href="index.html" class="hover:text-accent">Home</a>
+        <a href="about.html" class="hover:text-accent">About Us</a>
+        <a href="#services" class="hover:text-accent">Services</a>
+        <a href="#projects" class="hover:text-accent">Projects</a>
+        <a href="#contact" class="hover:text-accent">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm fixed w-full z-40">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="text-xl md:text-2xl font-bold text-primary">Hydro Solar Dynamics Ltd</div>
+      <div class="hidden md:flex space-x-6">
+        <a href="index.html" class="font-medium hover:text-accent">Home</a>
+        <a href="about.html" class="font-medium hover:text-accent">About</a>
+        <a href="#services" class="font-medium hover:text-accent">Services</a>
+        <a href="#projects" class="font-medium hover:text-accent">Projects</a>
+        <a href="#contact" class="font-medium hover:text-accent">Contact</a>
+      </div>
+      <button id="menu-toggle" class="md:hidden text-xl text-gray-700">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero Section with Parallax -->
+  <section id="home" class="parallax-hero">
+    <div class="parallax-content max-w-3xl">
+      <h1 class="text-3xl md:text-5xl font-bold mb-4">Reliable Water Solutions & Borehole Services</h1>
+      <p class="text-lg mb-8 max-w-2xl mx-auto">Delivering sustainable borehole drilling, solar pumping, and water analysis across Kenya.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="#contact" class="bg-secondary hover:bg-blue-400 text-white font-semibold py-3 px-7 rounded-lg shadow">Get a Quote</a>
+        <a href="#services" class="bg-transparent border-2 border-white hover:bg-white hover:text-gray-900 text-white font-semibold py-3 px-7 rounded-lg transition">Our Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section id="about" class="py-16 bg-light">
+    <div class="container mx-auto px-4 max-w-4xl text-center">
+      <h2 class="text-3xl font-bold mb-6">About Hydro Solar Dynamics Limited</h2>
+      <p class="mb-6">Founded on expertise in hydrogeology and renewable energy, we provide end-to-end water solutions—from site survey to solar-powered borehole systems—serving homes, farms, schools, and industries since 2012.</p>
+      <a href="#contact" class="inline-block text-accent font-medium hover:underline">Partner with us →</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Our Core Services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="border rounded-xl p-6 shadow-sm">
+          <h3 class="font-bold text-lg mb-2">Hydrogeological Surveys</h3>
+          <p class="text-gray-600">Scientific site assessment using resistivity & VES methods to locate high-yield aquifers.</p>
+        </div>
+        <div class="border rounded-xl p-6 shadow-sm">
+          <h3 class="font-bold text-lg mb-2">Borehole Drilling</h3>
+          <p class="text-gray-600">Precision rotary & air-flush drilling up to 350m with real-time yield monitoring.</p>
+        </div>
+        <div class="border rounded-xl p-6 shadow-sm">
+          <h3 class="font-bold text-lg mb-2">Borehole Solarization</h3>
+          <p class="text-gray-600">Solar pump systems with battery backup—zero grid dependency, low running cost.</p>
+        </div>
+        <div class="border rounded-xl p-6 shadow-sm">
+          <h3 class="font-bold text-lg mb-2">Pump Testing & Yield Analysis</h3>
+          <p class="text-gray-600">Step-drawdown tests to determine sustainable yield and pump efficiency.</p>
+        </div>
+        <div class="border rounded-xl p-6 shadow-sm">
+          <h3 class="font-bold text-lg mb-2">Water Quality Analysis</h3>
+          <p class="text-gray-600">Lab-certified testing for pH, nitrates, hardness, bacteria, and heavy metals.</p>
+        </div>
+        <div class="border rounded-xl p-6 shadow-sm">
+          <h3 class="font-bold text-lg mb-2">Maintenance & Servicing</h3>
+          <p class="text-gray-600">Preventive checks, pump repairs, and emergency response within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <h2 class="text-3xl font-bold text-center mb-10">Why Clients Trust Us</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="flex items-start">
+          <i class="fas fa-medal text-secondary text-xl mt-1 mr-3"></i>
+          <p><strong>NEMA & WRA Licensed</strong> – Fully compliant drilling and water handling</p>
+        </div>
+        <div class="flex items-start">
+          <i class="fas fa-solar-panel text-secondary text-xl mt-1 mr-3"></i>
+          <p><strong>Solar Integration Experts</strong> – From 0.5HP to 5HP solar pumping systems</p>
+        </div>
+        <div class="flex items-start">
+          <i class="fas fa-clock text-secondary text-xl mt-1 mr-3"></i>
+          <p><strong>Fast Turnaround</strong> – Site-to-completion in 5–10 days</p>
+        </div>
+        <div class="flex items-start">
+          <i class="fas fa-check-circle text-secondary text-xl mt-1 mr-3"></i>
+          <p><strong>100+ Boreholes Drilled</strong> – Across Nairobi, Machakos, Kiambu, Kajiado</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Our Work</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="project-card rounded-xl overflow-hidden shadow">
+          <img src="assets/borehole drilling.jpg" alt="Borehole in Machakos" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold">Residential Borehole – Ruai</h3>
+            <p class="text-sm text-gray-600">28m deep, 3,200L/hr yield, solar-powered</p>
+          </div>
+        </div>
+        <div class="project-card rounded-xl overflow-hidden shadow">
+          <img src="assets/irrigation systems.jpg" alt="Farm Solar Pump" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold">Irrigation System – Athi River</h3>
+            <p class="text-sm text-gray-600">2HP solar pump, 8,000L/day for greenhouse</p>
+          </div>
+        </div>
+        <div class="project-card rounded-xl overflow-hidden shadow">
+          <img src="assets/community borehole.jpg" alt="School Water Project" class="w-full h-48 object-cover">
+          <div class="p-4">
+            <h3 class="font-bold">Community Borehole – Kitengela</h3>
+            <p class="text-sm text-gray-600">With 10,000L storage tank & tap stands</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4 max-w-3xl">
+      <h2 class="text-3xl font-bold text-center mb-10">Client Feedback</h2>
+      <div class="space-y-5">
+        <blockquote class="bg-white p-6 rounded-lg shadow-sm italic border-l-4 border-secondary">
+          “Hydro Solar Dynamics drilled our borehole in just 4 days. The water is clean, and the solar system works flawlessly even during blackouts.”  
+          <br><strong>— David Omondi, Farmer, Machakos</strong>
+        </blockquote>
+        <blockquote class="bg-white p-6 rounded-lg shadow-sm italic border-l-4 border-secondary">
+          “Professional, transparent pricing, and they handled all regulatory paperwork. Highly recommended!”  
+          <br><strong>— Grace W., Estate Manager, Karen</strong>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section id="contact" class="py-16 bg-primary text-white">
+    <div class="container mx-auto px-4 max-w-4xl text-center">
+      <h2 class="text-3xl font-bold mb-4">Get Your Free Site Assessment</h2>
+      <p class="mb-8">Call or fill the form—we respond within 2 hours.</p>
+      <form id="contact-form" class="bg-white text-gray-800 p-6 rounded-xl shadow-lg max-w-xl mx-auto">
+        <input type="text" placeholder="Full Name" class="w-full mb-4 px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary" required>
+        <input type="email" placeholder="Email Address" class="w-full mb-4 px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary" required>
+        <input type="tel" placeholder="Phone Number" class="w-full mb-4 px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary" required>
+        <select class="w-full mb-4 px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary">
+          <option value="" disabled selected>Select Service of Interest</option>
+          <option>Borehole Drilling</option>
+          <option>Hydrogeological Survey</option>
+          <option>Solar Pump Installation</option>
+          <option>Water Testing</option>
+          <option>Maintenance Request</option>
+        </select>
+        <button type="submit" class="w-full bg-secondary text-white py-3 rounded-lg font-semibold hover:bg-blue-400 transition">Send Request</button>
+      </form>
+      <div class="mt-8 flex justify-center space-x-6 text-lg">
+        <a href="tel:+2547XXXXXXXX" class="hover:text-secondary"><i class="fas fa-phone mr-2"></i> Call Us</a>
+        <a href="https://wa.me/2547XXXXXXXX" class="hover:text-secondary"><i class="fab fa-whatsapp mr-2"></i> WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 py-10">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-bold text-white mb-3">Hydro Solar Dynamics Ltd</h3>
+          <p class="text-sm">End-to-end water solutions powered by science and solar energy.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Navigation</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#home" class="hover:text-white">Home</a></li>
+            <li><a href="#about" class="hover:text-white">About Us</a></li>
+            <li><a href="#services" class="hover:text-white">Services</a></li>
+            <li><a href="#projects" class="hover:text-white">Projects</a></li>
+            <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Contact</h4>
+          <p class="text-sm">📍 Utawala, Nairobi, Kenya</p>
+          <p class="text-sm">📞 +254 7XX XXX XXX</p>
+          <p class="text-sm">✉️ info@hydrosolardynamics.co.ke</p>
+        </div>
+        <div>
+          <h4 class="font-semibold text-white mb-3">Follow Us</h4>
+          <div class="flex space-x-4 text-xl">
+            <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/2547XXXXXXXX" class="hover:text-white"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-6 text-center text-sm">
+        &copy; 2025 Hydro Solar Dynamics Limited. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const closeMenu = document.getElementById('close-menu');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    menuToggle.addEventListener('click', () => mobileMenu.style.display = 'block');
+    closeMenu.addEventListener('click', () => mobileMenu.style.display = 'none');
+
+    // Close menu on link click & smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        mobileMenu.style.display = 'none';
+        const targetId = link.getAttribute('href');
+        const target = document.querySelector(targetId);
+        if (target) {
+          window.scrollTo({
+            top: target.offsetTop - 80,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Form handler
+    document.getElementById('contact-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! Our team will contact you shortly.');
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>

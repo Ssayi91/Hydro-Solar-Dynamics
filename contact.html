@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | Hydro Solar Dynamics Limited</title>
+  
+  <!-- Montserrat Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif']
+          },
+          colors: {
+            primary: '#0c4a6e',
+            secondary: '#0ea5e9',
+            accent: '#0284c7',
+            light: '#f8fafc'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .hero-bg {
+      background: linear-gradient(rgba(12, 74, 110, 0.548), rgba(12, 74, 110, 0.534)), 
+                  url('assets/community\ borehole.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .faq-question {
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    .faq-question:hover {
+      color: #0ea5e9;
+    }
+    .map-container {
+      height: 300px;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .whatsapp-btn {
+      background: #25D366;
+      color: white;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.875rem;
+      transition: background 0.3s;
+    }
+    .whatsapp-btn:hover {
+      background: #128C7E;
+    }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobile-menu" class="fixed inset-0 z-40 hidden">
+    <div class="fixed inset-0 bg-black bg-opacity-50" id="menu-backdrop"></div>
+    <div class="fixed top-0 right-0 h-full w-4/5 max-w-sm bg-white shadow-lg transform transition-transform duration-300 translate-x-full" id="menu-panel">
+      <div class="p-6 flex flex-col h-full">
+        <div class="flex justify-between items-center mb-8">
+          <div class="text-xl font-bold text-primary">Menu</div>
+          <button id="menu-close" class="text-gray-600 hover:text-gray-900">
+            <i class="fas fa-times text-2xl"></i>
+          </button>
+        </div>
+        <nav class="flex flex-col space-y-5">
+          <a href="index.html" class="text-lg font-medium hover:text-accent">Home</a>
+          <a href="about.html" class="text-lg font-medium hover:text-accent">About</a>
+          <a href="services.html" class="text-lg font-medium hover:text-accent">Services</a>
+          <a href="projects.html" class="text-lg font-medium hover:text-accent">Projects</a>
+          <a href="contact.html" class="text-lg font-medium text-accent">Contact</a>
+        </nav>
+        <div class="mt-auto pt-6 border-t border-gray-200">
+          <p class="text-sm text-gray-600">Hydro Solar Dynamics Ltd<br>© 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="text-xl md:text-2xl font-bold text-primary">Hydro Solar Dynamics Ltd</div>
+      <div class="hidden md:flex space-x-6">
+        <a href="index.html" class="font-medium hover:text-accent">Home</a>
+        <a href="about.html" class="font-medium hover:text-accent">About</a>
+        <a href="services.html" class="font-medium hover:text-accent">Services</a>
+        <a href="projects.html" class="font-medium hover:text-accent">Projects</a>
+        <a href="#" class="font-medium text-accent">Contact</a>
+      </div>
+      <button id="menu-toggle" class="md:hidden text-gray-800">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero-bg text-white text-center">
+    <div class="max-w-3xl px-4">
+      <h1 class="text-3xl md:text-4xl font-bold">Get in Touch</h1>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <section class="py-12 bg-white">
+    <div class="container mx-auto px-4 max-w-6xl">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        
+        <!-- Contact Info & Map -->
+        <!-- <div>
+          <h2 class="text-2xl font-bold text-primary mb-6">Contact Information</h2>
+          
+          <div class="space-y-5 mb-8">
+            <div class="flex items-start">
+              <i class="fas fa-map-marker-alt text-secondary mt-1 mr-4 text-xl"></i>
+              <div>
+                <h3 class="font-bold">Office Location</h3>
+                <p>Utawala, Nairobi, Kenya</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <i class="fas fa-phone-alt text-secondary mt-1 mr-4 text-xl"></i>
+              <div>
+                <h3 class="font-bold">Call Us</h3>
+                <p>+254 7XX XXX XXX</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <i class="fas fa-envelope text-secondary mt-1 mr-4 text-xl"></i>
+              <div>
+                <h3 class="font-bold">Email</h3>
+                <p>info@hydrosolardynamics.co.ke</p>
+              </div>
+            </div>
+            <div class="flex items-start">
+              <i class="fab fa-whatsapp text-secondary mt-1 mr-4 text-xl"></i>
+              <div>
+                <h3 class="font-bold">WhatsApp</h3>
+                <a href="https://wa.me/2547XXXXXXXX" class="whatsapp-btn">
+                  <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+              </div>
+            </div>
+          </div> -->
+
+          <!-- Google Map -->
+          <div class="mt-6">
+            <h3 class="font-bold mb-3">Our Location</h3>
+            <div class="map-container">
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.868308708334!2d36.920427!3d-1.224999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f115574464a3f%3A0x4f7a2a4df5734a2a!2sUtawala%2C%20Nairobi!5e0!3m2!1sen!2ske!4v1700000000000!5m2!1sen!2ske" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form & FAQs -->
+        <div>
+          <!-- Contact Form -->
+          <div class="bg-gray-50 p-6 rounded-xl mb-10">
+            <h2 class="text-2xl font-bold text-primary mb-4">Send Us a Message</h2>
+            <form id="contact-form">
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Full Name</label>
+                <input type="text" class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary focus:outline-none" required>
+              </div>
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Email</label>
+                <input type="email" class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary focus:outline-none" required>
+              </div>
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Phone</label>
+                <input type="tel" class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary focus:outline-none" required>
+              </div>
+              <div class="mb-4">
+                <label class="block text-sm font-medium mb-1">Service Interested In</label>
+                <select class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary focus:outline-none">
+                  <option>Borehole Drilling</option>
+                  <option>Hydrogeological Survey</option>
+                  <option>Solar Pump Installation</option>
+                  <option>Water Testing</option>
+                  <option>Maintenance</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="mb-6">
+                <label class="block text-sm font-medium mb-1">Message</label>
+                <textarea class="w-full px-4 py-2.5 border rounded-lg focus:ring-2 focus:ring-secondary focus:outline-none" rows="4"></textarea>
+              </div>
+              <button type="submit" class="w-full bg-secondary hover:bg-blue-500 text-white font-semibold py-3 rounded-lg transition">
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- FAQs -->
+          <div>
+            <h2 class="text-2xl font-bold text-primary mb-4">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+              <div class="border-b pb-4">
+                <div class="faq-question flex justify-between items-center font-medium">
+                  <span>How deep will my borehole be?</span>
+                  <i class="fas fa-chevron-down text-secondary"></i>
+                </div>
+                <div class="mt-2 text-gray-600 hidden">
+                  Depth depends on local geology, not price. We use scientific surveys to determine the optimal depth—typically 60m to 250m in Nairobi region.
+                </div>
+              </div>
+              <div class="border-b pb-4">
+                <div class="faq-question flex justify-between items-center font-medium">
+                  <span>Do you handle WRA registration?</span>
+                  <i class="fas fa-chevron-down text-secondary"></i>
+                </div>
+                <div class="mt-2 text-gray-600 hidden">
+                  Yes! We manage the entire process—from application to borehole registration—with full compliance from the Water Resources Authority.
+                </div>
+              </div>
+              <div class="border-b pb-4">
+                <div class="faq-question flex justify-between items-center font-medium">
+                  <span>What’s the cost of a solar pump?</span>
+                  <i class="fas fa-chevron-down text-secondary"></i>
+                </div>
+                <div class="mt-2 text-gray-600 hidden">
+                  A 1HP solar system starts at KES 180,000, including panels, pump, controller, and installation. We provide free ROI analysis.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL FOOTER WITH CONTACT INFO & SOCIAL LINKS -->
+  <footer class="bg-gray-900 text-gray-300 py-10">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        
+        <!-- Company -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">Hydro Solar Dynamics Ltd</h3>
+          <p class="text-sm">
+            End-to-end water solutions powered by science and solar energy across Kenya.
+          </p>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="font-semibold text-white mb-4">Contact Information</h4>
+          <div class="space-y-3 text-sm">
+            <div>
+              <p class="font-medium">Office Location</p>
+              <p>Utawala, Nairobi, Kenya</p>
+            </div>
+            <div>
+              <p class="font-medium">Call Us</p>
+              <p>+254 7XX XXX XXX</p>
+            </div>
+            <div>
+              <p class="font-medium">Email</p>
+              <p>info@hydrosolardynamics.co.ke</p>
+            </div>
+            <div>
+              <p class="font-medium">WhatsApp</p>
+              <a href="https://wa.me/2547XXXXXXXX" class="whatsapp-btn inline-block mt-1 px-3 py-1.5 text-xs">
+                <i class="fab fa-whatsapp mr-1"></i> Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition">About Us</a></li>
+            <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+            <li><a href="projects.html" class="hover:text-white transition">Projects</a></li>
+            <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div>
+          <h4 class="font-semibold text-white mb-4">Follow Us</h4>
+          <div class="flex space-x-4 text-xl mb-3">
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="text-gray-400 hover:text-white transition"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://wa.me/2547XXXXXXXX" class="text-gray-400 hover:text-[#25D366] transition"><i class="fab fa-whatsapp"></i></a>
+          </div>
+          <p class="text-sm text-gray-400">Stay updated on our latest projects and water solutions.</p>
+        </div>
+
+      </div>
+
+      <div class="border-t border-gray-800 mt-10 pt-6 text-center text-sm text-gray-500">
+        &copy; 2025 Hydro Solar Dynamics Limited. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    // Mobile Menu
+    const menuToggle = document.getElementById('menu-toggle');
+    const menuClose = document.getElementById('menu-close');
+    const menuBackdrop = document.getElementById('menu-backdrop');
+    const menuPanel = document.getElementById('menu-panel');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        mobileMenu.classList.remove('hidden');
+        setTimeout(() => menuPanel.classList.remove('translate-x-full'), 10);
+      });
+    }
+
+    function closeMenu() {
+      menuPanel.classList.add('translate-x-full');
+      setTimeout(() => mobileMenu.classList.add('hidden'), 300);
+    }
+
+    if (menuClose) menuClose.addEventListener('click', closeMenu);
+    if (menuBackdrop) menuBackdrop.addEventListener('click', closeMenu);
+
+    document.querySelectorAll('#menu-panel a').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+    // FAQ Toggle
+    document.querySelectorAll('.faq-question').forEach(item => {
+      item.addEventListener('click', () => {
+        const answer = item.nextElementSibling;
+        const icon = item.querySelector('i');
+        
+        if (answer.classList.contains('hidden')) {
+          answer.classList.remove('hidden');
+          icon.classList.remove('fa-chevron-down');
+          icon.classList.add('fa-chevron-up');
+        } else {
+          answer.classList.add('hidden');
+          icon.classList.remove('fa-chevron-up');
+          icon.classList.add('fa-chevron-down');
+        }
+      });
+    });
+
+    // Form Handler
+    document.getElementById('contact-form')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Thank you! We’ll contact you within 2 hours.');
+      this.reset();
+    });
+  </script>
+
+</body>
+</html>
